@@ -1,0 +1,90 @@
+{
+  "$schema": "https://static.parastorage.com/unpkg/wix-cli@latest/dist/schemas/wix-app-schema.json",
+  "appId": "REPLACE_WITH_YOUR_APP_ID",
+  "appName": "Wink Travel",
+  "version": "1.0.0",
+  "dashboard": {
+    "pages": [
+      {
+        "pageId": "wink-settings",
+        "displayName": "Wink Travel Settings",
+        "componentPath": "dashboard/src/index.tsx",
+        "icon": "https://elements.wink.travel/favicon.ico"
+      }
+    ]
+  },
+  "widgets": [
+    {
+      "widgetId": "wink-content",
+      "displayName": "Wink Content",
+      "description": "Embed curated Wink Travel content on your site.",
+      "componentPath": "widgets/src/WinkContent/widget.tsx",
+      "settingsComponentPath": "widgets/src/WinkContent/settings.tsx",
+      "defaultWidth": 800,
+      "defaultHeight": 600,
+      "minWidth": 300,
+      "minHeight": 200
+    },
+    {
+      "widgetId": "wink-lookup",
+      "displayName": "Wink Lookup",
+      "description": "Interactive travel inventory lookup for your visitors.",
+      "componentPath": "widgets/src/WinkLookup/widget.tsx",
+      "settingsComponentPath": "widgets/src/WinkLookup/settings.tsx",
+      "defaultWidth": 800,
+      "defaultHeight": 500,
+      "minWidth": 300,
+      "minHeight": 200
+    },
+    {
+      "widgetId": "wink-search",
+      "displayName": "Wink Search",
+      "description": "Full-featured travel search with filters.",
+      "componentPath": "widgets/src/WinkSearch/widget.tsx",
+      "settingsComponentPath": "widgets/src/WinkSearch/settings.tsx",
+      "defaultWidth": 960,
+      "defaultHeight": 700,
+      "minWidth": 400,
+      "minHeight": 300
+    },
+    {
+      "widgetId": "wink-account",
+      "displayName": "Wink Account",
+      "description": "Member account management — bookings, profile, preferences.",
+      "componentPath": "widgets/src/WinkAccount/widget.tsx",
+      "settingsComponentPath": "widgets/src/WinkAccount/settings.tsx",
+      "defaultWidth": 800,
+      "defaultHeight": 600,
+      "minWidth": 300,
+      "minHeight": 200
+    },
+    {
+      "widgetId": "wink-itinerary",
+      "displayName": "Wink Itinerary",
+      "description": "Travel itinerary builder and day-by-day planner.",
+      "componentPath": "widgets/src/WinkItinerary/widget.tsx",
+      "settingsComponentPath": "widgets/src/WinkItinerary/settings.tsx",
+      "defaultWidth": 900,
+      "defaultHeight": 700,
+      "minWidth": 400,
+      "minHeight": 300
+    },
+    {
+      "widgetId": "wink-cart",
+      "displayName": "Wink Cart",
+      "description": "Travel booking cart and checkout flow.",
+      "componentPath": "widgets/src/WinkCart/widget.tsx",
+      "settingsComponentPath": "widgets/src/WinkCart/settings.tsx",
+      "defaultWidth": 700,
+      "defaultHeight": 600,
+      "minWidth": 300,
+      "minHeight": 200
+    }
+  ],
+  "permissions": [
+    "WIX_SECRETS_MANAGER.READ",
+    "WIX_SECRETS_MANAGER.WRITE",
+    "WIX_DATA.READ",
+    "WIX_DATA.WRITE"
+  ]
+}

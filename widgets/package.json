@@ -1,0 +1,14 @@
+{
+  "name": "@wink-wix-app/widgets",
+  "version": "1.0.0",
+  "description": "Wink Travel Wix App - Custom widgets",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/react": "^18.3.0"
+  }
+}
